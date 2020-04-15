@@ -1,6 +1,6 @@
 Welcome to the Drone_Master_PID wiki!
 
-![image1](https://github.com/uav-operation-system/Drone_Master_PID/blob/master/image/image1.jpeg)
+![image1](.image/image1.jpeg)
 
 主编&项目策划： 西安电子科技大学 电子工程学院 吕瑞涛
 
