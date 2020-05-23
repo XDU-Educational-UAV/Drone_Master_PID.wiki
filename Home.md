@@ -1,6 +1,6 @@
-Welcome to the Drone_Master_PID wiki!
+# 西电航协教育无人机开发指南
 
-![image1](images/image1.jpeg)
+![image1](images/image1.png)
 
 主编&项目策划： 西安电子科技大学 电子工程学院 吕瑞涛
 
